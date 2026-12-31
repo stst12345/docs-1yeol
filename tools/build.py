@@ -19,6 +19,7 @@ NAV = {"en": [("Free Invoice Generator", "/invoice/"), ("Resignation Letter", "/
        "ko": [("청구서", "/ko/invoice/"), ("사직서", "/ko/resignation-letter/"),
               ("이력서", "/ko/resume/"), ("임대차 부속서류", "/ko/lease-addendum/")]}
 TODAY = date.today().isoformat()
+BUILD = "20261231g"  # asset cache key (bump when css/js change)
 
 
 def e(v):
@@ -133,7 +134,7 @@ def page(lang, title, desc, body, canonical, alt_ko, alt_en, ld_blocks, body_cla
     parts.append('  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.1.0/index.css">\n')
     if lang == "ko":
         parts.append('  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5.1.1/400.css">\n')
-    parts.append('  <link rel="stylesheet" href="/assets/style.css?v=20261231f">\n')
+    parts.append('  <link rel="stylesheet" href="/assets/style.css?v=%s">\n' % BUILD)
     if ads != "none":
         parts.append(head_ads())
     for block in ld_blocks:
@@ -156,9 +157,9 @@ def page(lang, title, desc, body, canonical, alt_ko, alt_en, ld_blocks, body_cla
                     url(lang, "privacy"), labels[1], labels[0]))
     parts.append('  </div>\n</footer>\n')
     parts.append('<script>window.DOC_I18N=%s;%s</script>\n' % (json.dumps(doc_i18n, ensure_ascii=False), extra_js))
-    parts.append('<script src="/assets/doc-core.js" defer></script>\n')
+    parts.append('<script src="/assets/doc-core.js?v=%s" defer></script>\n' % BUILD)
     if script:
-        parts.append('<script src="/assets/%s" defer></script>\n' % script)
+        parts.append('<script src="/assets/%s?v=%s" defer></script>\n' % (script, BUILD))
     parts.append('<script>setTimeout(function(){Array.prototype.forEach.call(document.querySelectorAll(".ad-wrap"),'
                  'function(w){var i=w.querySelector("ins.adsbygoogle");if(!i)return;var s=i.getAttribute("data-ad-status");'
                  'if(s==="unfilled"||(!s&&i.offsetHeight<8)){w.style.display="none";}});},4000);</script>\n')
