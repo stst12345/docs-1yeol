@@ -133,7 +133,7 @@ def page(lang, title, desc, body, canonical, alt_ko, alt_en, ld_blocks, body_cla
     parts.append('  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.1.0/index.css">\n')
     if lang == "ko":
         parts.append('  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5.1.1/400.css">\n')
-    parts.append('  <link rel="stylesheet" href="/assets/style.css?v=20261231b">\n')
+    parts.append('  <link rel="stylesheet" href="/assets/style.css?v=20261231c">\n')
     if ads != "none":
         parts.append(head_ads())
     for block in ld_blocks:
