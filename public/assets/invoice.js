@@ -62,7 +62,7 @@
     m.push({ t: 'gap', h: 6 });
     m.push({
       t: 'table',
-      cols: [{ w: 46 }, { w: 10, align: 'right' }, { w: 21, align: 'right' }, { w: 23, align: 'right' }],
+      cols: [{ w: 42 }, { w: 11, align: 'right' }, { w: 21, align: 'right' }, { w: 26, align: 'right' }],
       head: [T('desc'), T('qty'), T('price'), T('amount')],
       rows: rows
     });
