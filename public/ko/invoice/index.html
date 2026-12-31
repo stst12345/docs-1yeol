@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>무료 청구서(인보이스) 생성기 — PDF·워드, 회원가입·워터마크 없음</title>
+  <meta name="description" content="브라우저에서 바로 무료 청구서(인보이스)를 만드세요. 항목·수량·단가와 세금·할인을 넣으면 합계가 자동 계산되고, 깨끗한 A4 PDF나 워드 파일로 바로 저장됩니다. 회원가입·워터마크·결제 벽이 없고 입력값은 서버로 전송되거나 저장되지 않습니다. 로그인 없이 1분이면 됩니다.">
+  <link rel="canonical" href="https://docs.1yeol.com/ko/invoice/">
+  <link rel="alternate" hreflang="en" href="https://docs.1yeol.com/invoice/">
+  <link rel="alternate" hreflang="ko" href="https://docs.1yeol.com/ko/invoice/">
+  <link rel="alternate" hreflang="x-default" href="https://docs.1yeol.com/invoice/">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+  <meta name="google-adsense-account" content="ca-pub-3132562341790872">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PlainDocs">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="무료 청구서(인보이스) 생성기 — PDF·워드, 회원가입·워터마크 없음">
+  <meta property="og:description" content="브라우저에서 바로 무료 청구서(인보이스)를 만드세요. 항목·수량·단가와 세금·할인을 넣으면 합계가 자동 계산되고, 깨끗한 A4 PDF나 워드 파일로 바로 저장됩니다. 회원가입·워터마크·결제 벽이 없고 입력값은 서버로 전송되거나 저장되지 않습니다. 로그인 없이 1분이면 됩니다.">
+  <meta property="og:url" content="https://docs.1yeol.com/ko/invoice/">
+  <meta property="og:image" content="https://docs.1yeol.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="무료 청구서(인보이스) 생성기 — PDF·워드, 회원가입·워터마크 없음">
+  <meta name="twitter:description" content="브라우저에서 바로 무료 청구서(인보이스)를 만드세요. 항목·수량·단가와 세금·할인을 넣으면 합계가 자동 계산되고, 깨끗한 A4 PDF나 워드 파일로 바로 저장됩니다. 회원가입·워터마크·결제 벽이 없고 입력값은 서버로 전송되거나 저장되지 않습니다. 로그인 없이 1분이면 됩니다.">
+  <meta name="twitter:image" content="https://docs.1yeol.com/og-image.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.1.0/index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5.1.1/400.css">
+  <link rel="stylesheet" href="/assets/style.css?v=20261231b">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3132562341790872" crossorigin="anonymous"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"무료 청구서(인보이스) 생성기 — PDF·워드 저장","url":"https://docs.1yeol.com/ko/invoice/","applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"브라우저에서 바로 무료 청구서(인보이스)를 만드세요. 항목·수량·단가와 세금·할인을 넣으면 합계가 자동 계산되고, 깨끗한 A4 PDF나 워드 파일로 바로 저장됩니다. 회원가입·워터마크·결제 벽이 없고 입력값은 서버로 전송되거나 저장되지 않습니다. 로그인 없이 1분이면 됩니다.","publisher":{"@type":"Organization","name":"PlainDocs","url":"https://docs.1yeol.com/"}}</script>
+  <script type="application/ld+json">{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"정말 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 모든 기능이 무료이고 워터마크도, 체험 기간도, 결제 벽도 없습니다. 문서 바깥의 광고로 사이트를 운영하기 때문에 청구서 자체는 깨끗합니다."}},{"@type":"Question","name":"회원가입이 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 가입·이메일·로그인 없이 페이지에서 바로 작성하고 내려받으면 됩니다."}},{"@type":"Question","name":"입력한 내용이 서버로 가나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 모든 계산은 브라우저 자바스크립트에서 이뤄지고 서버로 전송되지 않습니다. 새로고침하면 입력값은 사라집니다."}},{"@type":"Question","name":"PDF 청구서를 세무·회계 증빙으로 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"상호, 청구서 번호, 발행일, 품목과 세액이 표시된 청구서는 일반적으로 거래 증빙으로 인정됩니다. 다만 전자세금계산서 발급 의무나 부가세 신고 방식은 나라와 제도마다 다르니, 국내 사업자라면 홈택스 전자세금계산서 요건을 함께 확인하세요. 이 도구는 세무 자문이 아닙니다."}},{"@type":"Question","name":"부가세는 어떻게 넣나요?","acceptedAnswer":{"@type":"Answer","text":"세금 이름에 '부가세(VAT)'를 적고 세율(10%)을 입력하면 됩니다. 세금은 할인을 적용한 금액에 대해 계산됩니다."}},{"@type":"Question","name":"워드 파일도 수정할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. .docx는 항목 표와 합계가 일반 워드 표로 저장되어, 발송 전에 금액이나 문구를 자유롭게 고칠 수 있습니다."}}],"@context":"https://schema.org"}</script>
+  <script type="application/ld+json">{"@type":"HowTo","name":"청구서 만드는 4단계","totalTime":"PT2M","step":[{"@type":"HowToStep","position":1,"name":"사업자·고객 정보 입력","text":"이름(상호), 주소와 연락처, 청구할 고객 정보를 넣습니다."},{"@type":"HowToStep","position":2,"name":"항목 나열","text":"품목마다 설명·수량·단가를 적고, 필요하면 줄을 추가하거나 지웁니다."},{"@type":"HowToStep","position":3,"name":"세금·할인·통화 설정","text":"원화를 포함한 7개 통화를 고를 수 있고, 합계는 입력하는 즉시 다시 계산됩니다."},{"@type":"HowToStep","position":4,"name":"PDF·워드로 저장","text":"텍스트를 선택할 수 있는 깨끗한 A4 PDF, 또는 워드·구글 문서에서 수정 가능한 .docx로 저장합니다."}],"tool":[{"@type":"HowToTool","name":"웹 브라우저"}],"@context":"https://schema.org"}</script>
+  <script type="application/ld+json">{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://docs.1yeol.com/ko/"},{"@type":"ListItem","position":2,"name":"무료 청구서(인보이스) 생성기 — PDF·워드 저장","item":"https://docs.1yeol.com/ko/invoice/"}],"@context":"https://schema.org"}</script>
+</head>
+<body class="invoice-ko" data-lang="ko">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-header" data-noprint>
+  <div class="wrap header-inner">
+    <a class="brand" href="https://docs.1yeol.com/ko/"><span class="brand-mark" aria-hidden="true">P</span><span><strong>PlainDocs</strong><small>무료 문서 생성기</small></span></a>
+    <nav class="nav" aria-label="주요 메뉴"><a href="/ko/invoice/">청구서</a><a href="/ko/resignation-letter/">사직서</a><a href="/ko/resume/">이력서</a><a href="/ko/lease-addendum/">임대차 부속서류</a></nav>
+    <a class="lang" href="https://docs.1yeol.com/invoice/" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">무료 · 로그인 없음 · 워터마크 없음</p>
+  <h1>무료 청구서(인보이스) 생성기 — PDF·워드 저장</h1>
+  <p class="lede">내 정보를 입력하면 청구서가 바로 만들어집니다. 완성된 PDF나 워드 파일로 저장하세요. 모든 계산은 브라우저 안에서만 이뤄지고 서버로 전송되는 값은 없습니다.</p>
+  <ul class="badges"><li>회원가입 없음</li><li>워터마크 없음</li><li>결제 없음</li><li>서버 전송 0건</li><li>PDF + 워드</li></ul>
+  <div class="answer"><p><strong>이 도구는 브라우저 안에서만 동작하는 무료 청구서 생성기입니다.</strong> 사업자 정보·항목·세금·할인을 입력하고 버튼 한 번으로 PDF나 워드 파일을 받으세요. 회원가입이 필요 없고, 입력한 내용은 서버에 저장되지 않으며, 결과물에 워터마크가 붙지 않습니다.</p></div>
+</div></section>
+<div class="wrap ad-wrap ad-top" data-noprint aria-label="광고" role="complementary">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3132562341790872" data-ad-slot="4150381309" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<section class="wrap tool" data-tool="invoice">
+<form id="docForm" class="panel form-col" data-noprint autocomplete="off" novalidate>
+<div class="mobile-bar"><a class="btn small" href="#preview">미리보기 ↓</a><button class="btn small primary" type="button" data-act="pdf">PDF 다운로드</button></div>
+<fieldset class="fgroup"><legend>내 사업자 정보</legend>
+<div class="form-grid">
+<div class="field"><label for="f_bizName">이름 또는 상호</label><input id="f_bizName" type="text" data-f="bizName" value="" placeholder="리베라 디자인" autocomplete="off"></div>
+<div class="field full"><label for="f_bizDetail">주소·이메일·연락처</label><textarea id="f_bizDetail" data-f="bizDetail" rows="3" placeholder="서울시 마포구 성미산로 12
+hello@example.com · 010-0000-0000"></textarea></div>
+</div>
+</fieldset>
+<div class="sep"></div>
+<fieldset class="fgroup"><legend>청구 대상</legend>
+<div class="form-grid">
+<div class="field"><label for="f_clientName">고객명</label><input id="f_clientName" type="text" data-f="clientName" value="" placeholder="브라이트패스 카페" autocomplete="off"></div>
+<div class="field full"><label for="f_clientDetail">고객 주소·이메일</label><textarea id="f_clientDetail" data-f="clientDetail" rows="2" placeholder="서울시 강남구 테헤란로 1
+pay@example.com"></textarea></div>
+</div>
+</fieldset>
+<div class="sep"></div>
+<fieldset class="fgroup"><legend>청구서 정보</legend>
+<div class="form-grid">
+<div class="field"><label for="f_invNumber">청구서 번호</label><input id="f_invNumber" type="text" data-f="invNumber" value="INV-0001" placeholder="" autocomplete="off"></div>
+<div class="field"><label for="f_invDate">발행일</label><input id="f_invDate" type="date" data-f="invDate" value=""></div>
+<div class="field"><label for="f_terms">결제 조건</label><select id="f_terms" data-f="terms"><option value="수령 즉시">수령 즉시</option><option value="7일 이내">7일 이내</option><option value="14일 이내">14일 이내</option><option value="30일 이내">30일 이내</option><option value="45일 이내">45일 이내</option><option value="60일 이내">60일 이내</option></select></div>
+<div class="field"><label for="f_dueDate">지급 기한</label><input id="f_dueDate" type="date" data-f="dueDate" value=""></div>
+<div class="field"><label for="f_currency">통화</label><select id="f_currency" data-f="currency"><option value="KRW">KRW — 원 (₩)</option><option value="USD">USD — 미국 달러 ($)</option><option value="EUR">EUR — 유로 (€)</option><option value="GBP">GBP — 파운드 (£)</option><option value="CAD">CAD — 캐나다 달러</option><option value="AUD">AUD — 호주 달러</option><option value="JPY">JPY — 엔 (¥)</option></select></div>
+<div class="field"><label for="f_taxLabel">세금 이름</label><input id="f_taxLabel" type="text" data-f="taxLabel" value="부가세" placeholder="부가세 (VAT)" autocomplete="off"></div>
+</div>
+</fieldset>
+<div class="sep"></div>
+<fieldset class="fgroup"><legend>청구 항목</legend>
+<div id="items" class="items"></div>
+<button class="btn small ghost" type="button" data-act="addItem" id="addItem">+ 항목 추가</button>
+<div class="totals-mini"><span>합계</span><span data-mini-total>—</span></div>
+</fieldset>
+<div class="sep"></div>
+<fieldset class="fgroup"><legend>세금·할인</legend>
+<div class="form-grid">
+<div class="field"><label for="f_taxRate">세율 %</label><input id="f_taxRate" type="number" inputmode="decimal" data-f="taxRate" value="0" placeholder="" step="any" min="0" max="100"></div>
+<div class="field"><label for="f_discountType">할인 방식</label><select id="f_discountType" data-f="discountType"><option value="none">없음</option><option value="percent">비율 %</option><option value="amount">정액</option></select></div>
+<div class="field"><label for="f_discountValue">할인 값</label><input id="f_discountValue" type="number" inputmode="decimal" data-f="discountValue" value="0" placeholder="" step="any" min="0"></div>
+</div>
+</fieldset>
+<div class="sep"></div>
+<fieldset class="fgroup"><legend>안내 문구</legend>
+<div class="form-grid">
+<div class="field full"><label for="f_notes">입금 계좌·결제 안내</label><textarea id="f_notes" data-f="notes" rows="2" placeholder="국민은행 000-000-000000 예금주 리베라 디자인"></textarea></div>
+<div class="field full"><label for="f_thanks">맺음말</label><input id="f_thanks" type="text" data-f="thanks" value="늘 함께해 주셔서 감사합니다." placeholder="" autocomplete="off"></div>
+</div>
+</fieldset>
+<div class="sep"></div>
+<div class="actions">
+  <button class="btn primary grow" type="button" data-act="pdf">PDF 다운로드</button>
+  <button class="btn grow" type="button" data-act="docx">워드 다운로드</button>
+  <button class="btn" type="button" data-act="print">인쇄</button>
+  <button class="btn" type="button" data-act="sample">예시 채우기</button>
+  <button class="btn" type="button" data-act="reset">초기화</button>
+</div>
+<p class="status" data-status role="status" aria-live="polite"></p>
+</form>
+<div class="preview-col" id="preview">
+  <div class="preview-bar">
+    <span class="lbl">실시간 미리보기</span>
+    <span class="fit" data-fit="0">A4</span>
+  </div>
+  <div class="doc-sheet" data-sheet aria-live="polite"></div>
+</div>
+</section>
+<div class="wrap ad-wrap ad-mid" data-noprint aria-label="광고" role="complementary">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3132562341790872" data-ad-slot="5046183088" data-ad-layout="in-article" data-ad-format="fluid"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<div class="wrap sections">
+  <div class="block"><h2>청구서 만드는 4단계</h2><ol class="steps"><li><strong>사업자·고객 정보 입력</strong> — 이름(상호), 주소와 연락처, 청구할 고객 정보를 넣습니다.</li><li><strong>항목 나열</strong> — 품목마다 설명·수량·단가를 적고, 필요하면 줄을 추가하거나 지웁니다.</li><li><strong>세금·할인·통화 설정</strong> — 원화를 포함한 7개 통화를 고를 수 있고, 합계는 입력하는 즉시 다시 계산됩니다.</li><li><strong>PDF·워드로 저장</strong> — 텍스트를 선택할 수 있는 깨끗한 A4 PDF, 또는 워드·구글 문서에서 수정 가능한 .docx로 저장합니다.</li></ol></div>
+  <div class="block"><h2>청구서 자주 묻는 질문</h2><div class="faq"><details><summary>정말 무료인가요?</summary><p>네. 모든 기능이 무료이고 워터마크도, 체험 기간도, 결제 벽도 없습니다. 문서 바깥의 광고로 사이트를 운영하기 때문에 청구서 자체는 깨끗합니다.</p></details><details><summary>회원가입이 필요한가요?</summary><p>아니요. 가입·이메일·로그인 없이 페이지에서 바로 작성하고 내려받으면 됩니다.</p></details><details><summary>입력한 내용이 서버로 가나요?</summary><p>아니요. 모든 계산은 브라우저 자바스크립트에서 이뤄지고 서버로 전송되지 않습니다. 새로고침하면 입력값은 사라집니다.</p></details><details><summary>PDF 청구서를 세무·회계 증빙으로 쓸 수 있나요?</summary><p>상호, 청구서 번호, 발행일, 품목과 세액이 표시된 청구서는 일반적으로 거래 증빙으로 인정됩니다. 다만 전자세금계산서 발급 의무나 부가세 신고 방식은 나라와 제도마다 다르니, 국내 사업자라면 홈택스 전자세금계산서 요건을 함께 확인하세요. 이 도구는 세무 자문이 아닙니다.</p></details><details><summary>부가세는 어떻게 넣나요?</summary><p>세금 이름에 &#x27;부가세(VAT)&#x27;를 적고 세율(10%)을 입력하면 됩니다. 세금은 할인을 적용한 금액에 대해 계산됩니다.</p></details><details><summary>워드 파일도 수정할 수 있나요?</summary><p>네. .docx는 항목 표와 합계가 일반 워드 표로 저장되어, 발송 전에 금액이나 문구를 자유롭게 고칠 수 있습니다.</p></details></div></div>
+  <div class="block"><h2>다른 무료 문서 도구</h2><div class="cards"><a class="card" href="https://docs.1yeol.com/ko/resignation-letter/"><span class="ico" aria-hidden="true">✍️</span><strong>사직서·퇴사 통보서</strong><span>정중한 통보·간단한 인사·즉시 사직 3가지 톤</span><span class="go">열기 →</span></a><a class="card" href="https://docs.1yeol.com/ko/resume/"><span class="ico" aria-hidden="true">📄</span><strong>ATS 이력서 만들기</strong><span>1페이지·단일 컬럼·표준 제목</span><span class="go">열기 →</span></a><a class="card" href="https://docs.1yeol.com/ko/lease-addendum/"><span class="ico" aria-hidden="true">🏠</span><strong>임대차 부속서류·영수증</strong><span>반려동물·수리·연장 부속서류, 임대료 영수증</span><span class="go">열기 →</span></a></div></div>
+</div>
+<div class="wrap ad-wrap ad-bottom" data-noprint aria-label="광고" role="complementary">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3132562341790872" data-ad-slot="2228448054" data-ad-format="autorelaxed"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+</main>
+<footer class="site-footer" data-noprint>
+  <div class="wrap frow">
+    <p style="margin:0">© 2026 PlainDocs · 문서는 사용자의 기기에서 만들어집니다.</p>
+    <nav aria-label="하단 메뉴"><a href="https://docs.1yeol.com/ko/">홈</a><a href="https://docs.1yeol.com/ko/privacy/">개인정보·면책</a><a href="https://hub.1yeol.com/" rel="noopener">무료 문서 도구</a></nav>
+  </div>
+</footer>
+<script>window.DOC_I18N={"pdfWorking": "PDF 준비 중…", "pdfFallback": "PDF를 만들지 못했습니다. 인쇄 창이 열리면 'PDF로 저장'을 선택하세요.", "savedPdf": "PDF를 내려받았습니다.", "savedDocx": "워드 파일을 내려받았습니다.", "sample": "예시 채우기", "reset": "초기화", "pdf": "PDF 다운로드", "docx": "워드 다운로드", "print": "인쇄", "inv.title": "청구서", "inv.number": "청구서 번호", "inv.date": "발행일", "inv.due": "지급 기한", "inv.terms": "결제 조건", "inv.billTo": "청구 대상", "inv.desc": "내역", "inv.qty": "수량", "inv.price": "단가", "inv.amount": "금액", "inv.subtotal": "소계", "inv.discount": "할인", "inv.tax": "세금", "inv.amountDue": "청구 합계", "inv.payment": "입금 안내", "inv.descPh": "브랜드 디자인", "inv.remove": "줄 삭제", "inv.locale": "ko-KR"};window.DOC_SAMPLE={"fields": {"bizName": "리베라 디자인", "bizDetail": "서울시 마포구 성미산로 12\nhello@riveradesign.kr · 010-0000-0000", "clientName": "(주)브라이트패스", "clientDetail": "서울시 강남구 테헤란로 1\npay@brightpath.kr", "invNumber": "INV-2026-042", "currency": "KRW", "taxLabel": "부가세", "taxRate": "10", "discountType": "none", "discountValue": "0", "notes": "국민은행 000-000-000000 예금주 리베라 디자인. 입금 시 청구서 번호를 적어 주세요.", "thanks": "늘 함께해 주셔서 감사합니다."}, "items": [["브랜드 디자인 — 로고·컬러·서체", 1, 2400000], ["랜딩페이지 디자인 (2페이지)", 2, 450000], ["런칭 페이지 카피라이팅", 1, 380000]]};</script>
+<script src="/assets/doc-core.js" defer></script>
+<script src="/assets/invoice.js" defer></script>
+<script>setTimeout(function(){Array.prototype.forEach.call(document.querySelectorAll(".ad-wrap"),function(w){var i=w.querySelector("ins.adsbygoogle");if(!i)return;var s=i.getAttribute("data-ad-status");if(s==="unfilled"||(!s&&i.offsetHeight<8)){w.style.display="none";}});},4000);</script>
+</body>
+</html>
