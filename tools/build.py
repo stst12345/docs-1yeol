@@ -293,7 +293,7 @@ def tool_page(key, lang):
     legal = ('<div class="block"><p class="legal">%s</p></div>\n' % p["legal"]) if p.get("legal") else ""
 
     body = []
-    body.append('<main id="main">\n<section class="hero"><div class="wrap">\n')
+    body.append('<main id="main">\n<section class="hero" data-noprint><div class="wrap">\n')
     body.append('  <p class="eyebrow">%s</p>\n  <h1>%s</h1>\n  <p class="lede">%s</p>\n' % (e(p["eyebrow"]), p["h1"], e(p["lede"])))
     body.append('  <ul class="badges">%s</ul>\n' % badges)
     body.append('  <div class="answer"><p>%s</p></div>\n' % p["answer"])
@@ -301,7 +301,7 @@ def tool_page(key, lang):
     body.append(ad("top", lang))
     body.append('<section class="wrap tool" data-tool="%s">\n' % key)
     body.append(form_html(key, lang))
-    body.append('<div class="preview-col" id="preview">\n  <div class="preview-bar">\n'
+    body.append('<div class="preview-col" id="preview">\n  <div class="preview-bar" data-noprint>\n'
                  '    <span class="lbl">%s</span>\n'
                  '    <span class="fit" data-fit="0">%s</span>\n  </div>\n'
                  '  <div class="doc-sheet" data-sheet aria-live="polite"></div>\n</div>\n'
@@ -309,7 +309,7 @@ def tool_page(key, lang):
                     "A4" if key != "resume" else ("One-page check" if lang == "en" else "1페이지 확인")))
     body.append('</section>\n')
     body.append(ad("mid", lang))
-    body.append('<div class="wrap sections">\n')
+    body.append('<div class="wrap sections" data-noprint>\n')
     body.append('  <div class="block"><h2>%s</h2><ol class="steps">%s</ol></div>\n' % (e(p["stepsTitle"]), steps))
     body.append('  <div class="block"><h2>%s</h2><div class="faq">%s</div></div>\n' % (e(p["faqTitle"]), faq))
     if legal:

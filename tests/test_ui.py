@@ -103,7 +103,7 @@ def run_tool(page, slug, sample_label, expect, fname_prefix, tag):
     # PDF download
     try:
         with page.expect_download(timeout=120000) as dl:
-            page.click('[data-act="pdf"]')
+            page.click('.actions [data-act="pdf"]')
         d = dl.value
         path = os.path.join(OUT, f"{tag}.pdf")
         d.save_as(path)
@@ -121,7 +121,7 @@ def run_tool(page, slug, sample_label, expect, fname_prefix, tag):
     # DOCX download
     try:
         with page.expect_download(timeout=60000) as dl2:
-            page.click('[data-act="docx"]')
+            page.click('.actions [data-act="docx"]')
         d2 = dl2.value
         path2 = os.path.join(OUT, f"{tag}.docx")
         d2.save_as(path2)
@@ -147,6 +147,19 @@ def main():
             run_tool(page, slug, label, expect, prefix, slug.replace("-", "_"))
         for slug, label, expect, prefix in KO_TOOLS:
             run_tool(page, slug, label, expect, prefix, "ko_" + slug.split("/")[-1].replace("-", "_"))
+
+        # print path: only the document sheet survives @media print
+        page.goto(BASE + "/invoice/", wait_until="load")
+        page.wait_for_timeout(500)
+        page.click('[data-act="sample"]')
+        page.wait_for_timeout(400)
+        page.emulate_media(media="print")
+        page.pdf(path=os.path.join(OUT, "print_invoice.pdf"), format="A4", print_background=True)
+        page.emulate_media(media="screen")
+        pp, ptext = pdf_text(os.path.join(OUT, "print_invoice.pdf"))
+        check("print → A4 PDF", pp >= 1 and "INVOICE" in ptext, f"{pp}p")
+        check("print hides site chrome", "Live preview" not in ptext and "Invoice questions" not in ptext, ptext[:100])
+        check("print keeps totals", "3,585.24" in ptext, ptext[-80:])
 
         # hub pages
         for slug, tag in (("", "hub_en"), ("ko", "hub_ko")):
